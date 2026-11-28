@@ -1,7 +1,11 @@
-res://ui/overlays/SettingsOverlay/SettingsOverlay.gd
-res://theme/theme.tres
-res://autoload/globalData.gd
 res://ui/overlays/SlotsPanel/SlotsPanel.tscn
-res://ui/VNStage/VNStageController.gd
-res://ui/VNStage/VNStage.tscn
+res://theme/theme.tres
 res://ui/overlays/SlotsPanel/SlotsPanel.gd
+res://data/pt/ui.json
+res://data/en/ui.json
+res://ui/debug/VNDebugEditor.tscn
+res://ui/VNStage/VNStageController.gd
+res://ui/debug/VNDebugEditor.gd
+res://ui/VNStage/VNStage.tscn
+res://data/res_manifest.json
+res://README.md

@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1795826878
+::res://::1795880466
 icon.svg::CompressedTexture2D::3539899178934397982::1795544852::1795547900::1::::<><><>0<>0<>b5357f92959781cea75918befb2abb8d<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 README.md::TextFile::-1::1795544852::0::1::::<><><>0<>0<><>::
 ::res://assets/::1795544852
@@ -239,17 +239,18 @@ lucas_pose_thinking_pijama_bandagens.png::CompressedTexture2D::23986482885389249
 lucas_pose_thinking_social.png::CompressedTexture2D::3334088238070440348::1795544852::1795544852::1::::<><><>0<>0<>9cb9d25d5d1aaf2a779fdde8813740f4<>res://.godot/imported/lucas_pose_thinking_social.png-f097dbeb00437dc48c957c36d378ac34.ctex::
 lucas_pose_thinking_social_tie.png::CompressedTexture2D::5675101189550165158::1795544852::1795544852::1::::<><><>0<>0<>e48592990e4be093a67c09cb307fdd78<>res://.godot/imported/lucas_pose_thinking_social_tie.png-8685b5a164ea1649f128200c59615db2.ctex::
 lucas_pose_thinking_social_tie_vest.png::CompressedTexture2D::2262859001317317461::1795544852::1795544852::1::::<><><>0<>0<>c1de9fe134ac8cae075b6a4f422a1f6a<>res://.godot/imported/lucas_pose_thinking_social_tie_vest.png-065838e7f89ab56575154b8fcf729cb4.ctex::
-::res://autoload/::1795825290
-globalData.gd::GDScript::3115499616423692749::1795825290::0::1::::<>Node<><>0<>0<><>::
+::res://autoload/::1795827284
+globalData.gd::GDScript::3115499616423692749::1795827284::0::1::::<>Node<><>0<>0<><>::
 ::res://data/::1795548629
 res_manifest.json::JSON::-1::1795548629::0::1::::<><><>0<>0<><>::
-::res://data/en/::1795549489
-ui.json::JSON::-1::1795549489::0::1::::<><><>0<>0<><>::
-::res://data/pt/::1795548475
+::res://data/en/::1795885197
+ui.json::JSON::-1::1795885197::0::1::::<><><>0<>0<><>::
+::res://data/pt/::1795881023
+res_script (2).vn::TextFile::-1::1795885197::0::1::::<><><>0<>0<><>::
 res_cap1.vn::TextFile::-1::1795548475::0::1::::<><><>0<>0<><>::
 res_prologo.vn::TextFile::-1::1795548475::0::1::::<><><>0<>0<><>::
-res_script.vn::TextFile::-1::1795544852::0::1::::<><><>0<>0<><>::
-ui.json::JSON::-1::1795548225::0::1::::<><><>0<>0<><>::
+res_script.vn::TextFile::-1::1795885197::0::1::::<><><>0<>0<><>::
+ui.json::JSON::-1::1795885197::0::1::::<><><>0<>0<><>::
 ::res://krita/::1795547900
 lucasbase.png::CompressedTexture2D::1083641058275484633::1795544852::1795547900::1::::<><><>0<>0<>49400a8a2b42c326ecbecf7cd64eb78d<>res://.godot/imported/lucasbase.png-ff335c11c64f1e5a0db33da902f51a60.ctex::
 lucaspijama.png::CompressedTexture2D::7630604918254804650::1795544852::1795547900::1::::<><><>0<>0<>544d410724e441d9a8336dd55c8eb93b<>res://.godot/imported/lucaspijama.png-c5c09301fbc6a67e435f3d2a30ab2d33.ctex::
@@ -257,15 +258,18 @@ lucassocial.png::CompressedTexture2D::4306050230908566216::1795544852::179554790
 ::res://personagens/::1795544852
 layeredCharacter.gd::GDScript::7177430663146614726::1795544852::0::1::::LayeredCharacterSprite<>Control<><>0<>0<><>::
 layeredCharacter.tscn::PackedScene::1358338847821594253::1795544852::0::1::::<><><>0<>0<><>::uid://dai2h77k3chik::::res://personagens/layeredCharacter.gd
-::res://theme/::1795821135
+::res://theme/::1795880994
 default_bus_layout.tres::AudioBusLayout::1813059470837470842::1795544852::0::1::::<><><>0<>0<><>::
-theme.tres::Theme::8084420662630079535::1795821135::0::1::::<><><>0<>0<><>::uid://cplt6k6o0l5wk::::res://assets/gui/button/idle_background.png<>uid://daeeixxi85v2g::::res://assets/gui/slider/vertical_idle_thumb.png<>uid://ftpxkdmprjgn::::res://assets/Mayin'sHand-Regular.ttf<>uid://dhr7r6sbyglvp::::res://assets/gui/button/hover_background.png<>uid://b7unjltmgkk0b::::res://assets/gui/slider/vertical_hover_thumb.png<>uid://bh3g46uf44fd4::::res://assets/gui/slider/vertical_hover_bar.png<>uid://7jo3t87iop2l::::res://assets/gui/slider/vertical_idle_bar.png
-::res://ui/::1795544853
+theme.tres::Theme::8084420662630079535::1795880994::0::1::::<><><>0<>0<><>::uid://cplt6k6o0l5wk::::res://assets/gui/button/idle_background.png<>uid://daeeixxi85v2g::::res://assets/gui/slider/vertical_idle_thumb.png<>uid://ftpxkdmprjgn::::res://assets/Mayin'sHand-Regular.ttf<>uid://dhr7r6sbyglvp::::res://assets/gui/button/hover_background.png<>uid://b7unjltmgkk0b::::res://assets/gui/slider/vertical_hover_thumb.png<>uid://bh3g46uf44fd4::::res://assets/gui/slider/vertical_hover_bar.png<>uid://7jo3t87iop2l::::res://assets/gui/slider/vertical_idle_bar.png
+::res://ui/::1795883170
 ::res://ui/components/::1795544853
 NavHoverButton.gd::GDScript::3166360156763042967::1795544853::0::1::::NavHoverButton<>Button<><>0<>0<><>::
-::res://ui/GameMenuShell/::1795826263
+::res://ui/debug/::1795885046
+VNDebugEditor.gd::GDScript::356300400845475535::1795885046::0::1::::VNDebugEditor<>Control<><>0<>0<><>::
+VNDebugEditor.tscn::PackedScene::4569695110010533731::1795885046::0::1::::<><><>0<>0<><>::uid://fcuhlf2ueoih::::res://ui/debug/VNDebugEditor.gd
+::res://ui/GameMenuShell/::1795831200
 GameMenuShell.gd::GDScript::7398398270483421979::1795825929::0::1::::GameMenuShell<>Control<><>0<>0<><>::
-GameMenuShell.tscn::PackedScene::4418906231038669354::1795826263::0::1::::<><><>0<>0<><>::uid://ddn3sku7l7myl::::res://ui/GameMenuShell/GameMenuShell.gd<>uid://cdl0o14u2b5vl::::res://assets/gui/game_menu.png<>uid://rcxsjuh38u1e::::res://assets/gui/overlay/game_menu.png<>uid://bld2qvqmwj2ln::::res://ui/components/NavHoverButton.gd<>uid://dngfhyuquqn3d::::res://theme/theme.tres
+GameMenuShell.tscn::PackedScene::4418906231038669354::1795831200::0::1::::<><><>0<>0<><>::uid://ddn3sku7l7myl::::res://ui/GameMenuShell/GameMenuShell.gd<>uid://cdl0o14u2b5vl::::res://assets/gui/game_menu.png<>uid://rcxsjuh38u1e::::res://assets/gui/overlay/game_menu.png<>uid://bld2qvqmwj2ln::::res://ui/components/NavHoverButton.gd<>uid://dngfhyuquqn3d::::res://theme/theme.tres
 ::res://ui/MainMenu/::1795544853
 MainMenu.gd::GDScript::7494320251905417696::1795544853::0::1::::<>Control<><>0<>0<><>::
 MainMenu.tscn::PackedScene::2953261578618367399::1795544853::0::1::::<><><>0<>0<><>::uid://de1kmhykptd1y::::res://ui/MainMenu/MainMenu.gd<>uid://bllk7txq88lva::::res://assets/gui/mainmenu/1.png<>uid://cpds2ke6ck6t4::::res://assets/gui/logo.png<>uid://c3k0cxp4jbwer::::res://assets/gui/mainmenu/2.png<>uid://c8vsmblk6g23v::::res://assets/gui/overlay/main_menu.png<>uid://71cup02o6jk0::::res://assets/gui/mainmenu/3.png<>uid://bld2qvqmwj2ln::::res://ui/components/NavHoverButton.gd<>uid://dxby6vpx201jb::::res://assets/gui/mainmenu/4.png<>uid://bgr2tfopf0acr::::res://assets/audio/music/Week 1 - Retro Lounge UNUSED ALT.ogg<>uid://y5bm4v27lvli::::res://assets/gui/mainmenu/5.png<>uid://cf8528pi0ute0::::res://assets/gui/mainmenu/6.png<>uid://dngfhyuquqn3d::::res://theme/theme.tres
@@ -282,15 +286,15 @@ GalleryOverlay.tscn::PackedScene::2693131430121403904::1795823669::0::1::::<><><
 ::res://ui/overlays/HistoryOverlay/::1795824883
 HistoryOverlay.gd::GDScript::6909359815660215985::1795823381::0::1::::HistoryOverlay<>Control<><>0<>0<><>::
 HistoryOverlay.tscn::PackedScene::3376547369350259864::1795824883::0::1::::<><><>0<>0<><>::uid://c5o7e8twh70c0::::res://ui/overlays/HistoryOverlay/HistoryOverlay.gd
-::res://ui/overlays/SettingsOverlay/::1795825319
-SettingsOverlay.gd::GDScript::6099953020332991711::1795825319::0::1::::SettingsOverlay<>Control<><>0<>0<><>::
+::res://ui/overlays/SettingsOverlay/::1795827189
+SettingsOverlay.gd::GDScript::6099953020332991711::1795827189::0::1::::SettingsOverlay<>Control<><>0<>0<><>::
 SettingsOverlay.tscn::PackedScene::1477801015139272129::1795823568::0::1::::<><><>0<>0<><>::uid://cs54lnkbpd7up::::res://ui/overlays/SettingsOverlay/SettingsOverlay.gd
-::res://ui/overlays/SlotsPanel/::1795825579
-SlotsPanel.gd::GDScript::9095965269134451121::1795825579::0::1::::SlotsPanel<>Control<><>0<>0<><>::
-SlotsPanel.tscn::PackedScene::6885315252248970621::1795823510::0::1::::<><><>0<>0<><>::uid://d2ufhphmmtr0d::::res://ui/overlays/SlotsPanel/SlotsPanel.gd
+::res://ui/overlays/SlotsPanel/::1795881031
+SlotsPanel.gd::GDScript::9095965269134451121::1795880994::0::1::::SlotsPanel<>Control<><>0<>0<><>::
+SlotsPanel.tscn::PackedScene::6885315252248970621::1795881031::0::1::::<><><>0<>0<><>::uid://d2ufhphmmtr0d::::res://ui/overlays/SlotsPanel/SlotsPanel.gd
 ::res://ui/SplashScreen/::1795822996
 SplashScreen.gd::GDScript::8273196437073623574::1795544853::0::1::::<>Control<><>0<>0<><>::
 SplashScreen.tscn::PackedScene::2979798351460074170::1795822996::0::1::::<><><>0<>0<><>::uid://dp4ulpdkvsycs::::res://ui/SplashScreen/SplashScreen.gd
-::res://ui/VNStage/::1795826264
-VNStage.tscn::PackedScene::3688058521556635539::1795825009::0::1::::<><><>0<>0<><>::uid://mbqtmq3mbt66::::res://ui/VNStage/VNStageController.gd<>uid://c4k3getgn5fxl::::res://assets/Rich Eatin'.otf
-VNStageController.gd::GDScript::845336559664267473::1795826264::0::1::::VNStageController<>Control<><>0<>0<><>::
+::res://ui/VNStage/::1795883302
+VNStage.tscn::PackedScene::3688058521556635539::1795830019::0::1::::<><><>0<>0<><>::uid://mbqtmq3mbt66::::res://ui/VNStage/VNStageController.gd<>uid://c4k3getgn5fxl::::res://assets/Rich Eatin'.otf
+VNStageController.gd::GDScript::845336559664267473::1795883302::0::1::::VNStageController<>Control<><>0<>0<><>::

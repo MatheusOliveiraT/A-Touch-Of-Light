@@ -100,7 +100,7 @@
 	  ],
 	  "groups": {
 		"outfit": {
-		  "default": "base_social_tie_vest",
+		  "default": "base_social",
 		  "items": {
 			"base_naked": "res://assets/images/sprites/lucas/pose/lucas_pose_base_naked.png",
 			"base_pijama": "res://assets/images/sprites/lucas/pose/lucas_pose_base_pijama.png",

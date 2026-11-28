@@ -83,17 +83,17 @@ layout_mode = 2
 theme = ExtResource("4_rr028")
 script = ExtResource("4_lsglm")
 
-[node name="MainMenuButton" type="Button" parent="NavigationVBox" unique_id=1280159759]
-layout_mode = 2
-theme = ExtResource("4_rr028")
-script = ExtResource("4_lsglm")
-
 [node name="AboutButton" type="Button" parent="NavigationVBox" unique_id=120037791]
 layout_mode = 2
 theme = ExtResource("4_rr028")
 script = ExtResource("4_lsglm")
 
 [node name="HelpButton" type="Button" parent="NavigationVBox" unique_id=652896544]
+layout_mode = 2
+theme = ExtResource("4_rr028")
+script = ExtResource("4_lsglm")
+
+[node name="MainMenuButton" type="Button" parent="NavigationVBox" unique_id=1280159759]
 layout_mode = 2
 theme = ExtResource("4_rr028")
 script = ExtResource("4_lsglm")

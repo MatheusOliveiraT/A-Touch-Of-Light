@@ -10,6 +10,18 @@ const SAVE_DIR := "user://saves/"
 const SLOTS_PER_PAGE := 6
 const TOTAL_PAGES := 10
 
+const MONTHS_PT := {
+	1: "janeiro", 2: "fevereiro", 3: "março", 4: "abril",
+	5: "maio", 6: "junho", 7: "julho", 8: "agosto",
+	9: "setembro", 10: "outubro", 11: "novembro", 12: "dezembro"
+}
+
+const MONTHS_EN := {
+	1: "January", 2: "February", 3: "March", 4: "April",
+	5: "May", 6: "June", 7: "July", 8: "August",
+	9: "September", 10: "October", 11: "November", 12: "December"
+}
+
 @export var stage_scene_path := "res://ui/VNStage/VNStage.tscn"
 
 @onready var prev_page_btn: Button = $PanelContainer/MarginContainer/VBoxContainer/PageControlsHBox/PrevPageButton
@@ -94,9 +106,9 @@ func _populate_slots() -> void:
 		vbox.add_child(info_lbl)
 		if exists:
 			var info := _read_slot_metadata(path)
-			var label_str := str(info.get("label", ""))
-			var date_str := str(info.get("timestamp", ""))
-			info_lbl.text = "Slot %02d — %s\n%s" % [slot_num, label_str, date_str]
+			var raw_ts := str(info.get("timestamp", ""))
+			var formatted_date := _format_full_date(raw_ts)
+			info_lbl.text = "Slot %02d\n%s" % [slot_num, formatted_date]
 			thumb_rect.texture = _load_thumbnail_texture(thumb_path)
 			btn.pressed.connect(func(): _on_slot_pressed(slot_num))
 		else:
@@ -109,6 +121,30 @@ func _populate_slots() -> void:
 			first_enabled_btn = btn
 	if first_enabled_btn:
 		first_enabled_btn.call_deferred("grab_focus")
+
+func _format_full_date(iso_timestamp: String) -> String:
+	if iso_timestamp.is_empty():
+		return ""
+	var dt := Time.get_datetime_dict_from_datetime_string(iso_timestamp, false)
+	if dt.is_empty():
+		return iso_timestamp
+	var year: int = int(dt.get("year", 0))
+	var month: int = int(dt.get("month", 1))
+	var day: int = int(dt.get("day", 1))
+	var hour: int = int(dt.get("hour", 0))
+	var minute: int = int(dt.get("minute", 0))
+	var lang := _get_current_lang()
+	var at_word := _tr_or("slots", "at", "às" if lang == "pt" else "at")
+	if lang == "en":
+		var month_en: String = MONTHS_EN.get(month, str(month))
+		return "%s %d, %d %s %02d:%02d" % [month_en, day, year, at_word, hour, minute]
+	var month_pt: String = MONTHS_PT.get(month, str(month))
+	return "%d de %s de %d %s %02d:%02d" % [day, month_pt, year, at_word, hour, minute]
+
+func _get_current_lang() -> String:
+	if typeof(GlobalData) != TYPE_NIL and GlobalData.settings is Dictionary:
+		return str(GlobalData.settings.get("language", GlobalData.DEFAULT_LANG)).to_lower()
+	return "pt"
 
 func _on_slot_pressed(slot_num: int) -> void:
 	var path := _get_slot_path(slot_num)

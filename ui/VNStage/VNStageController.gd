@@ -7,6 +7,7 @@ signal skip_state_changed(is_skipping: bool)
 
 const LAYERED_CHAR_SCENE := preload("res://personagens/layeredCharacter.tscn")
 const GAME_MENU_SHELL_PATH := "res://ui/GameMenuShell/GameMenuShell.tscn"
+const DEBUG_EDITOR_PATH := "res://ui/debug/VNDebugEditor.tscn"
 const MAX_ROLLBACK_STEPS := 60
 const MAX_HISTORY_ENTRIES := 250
 const SKIP_STEP_INTERVAL := 0.03
@@ -57,6 +58,7 @@ var _skip_timer := 0.0
 var _current_dialogue_uid := ""
 var _active_menu_shell: GameMenuShell = null
 var _confirm_main_menu_dialog: ConfirmationDialog = null
+var _debug_editor: Control = null
 
 var pending_input_var := ""
 var type_tween: Tween
@@ -152,6 +154,40 @@ func _unhandled_input(event: InputEvent) -> void:
 			set_skipping(false)
 		get_viewport().set_input_as_handled()
 		rollback()
+	if OS.is_debug_build() and event is InputEventKey and event.pressed and not event.echo:
+		if event.keycode == KEY_F12:
+			get_viewport().set_input_as_handled()
+			toggle_debug_editor()
+			return
+
+func toggle_debug_editor() -> void:
+	if is_instance_valid(_debug_editor):
+		_debug_editor.queue_free()
+		_debug_editor = null
+		is_paused = false
+		return
+	if not ResourceLoader.exists(DEBUG_EDITOR_PATH):
+		return
+	set_skipping(false)
+	is_paused = true
+	var editor_scene := load(DEBUG_EDITOR_PATH) as PackedScene
+	_debug_editor = editor_scene.instantiate()
+	if _debug_editor.has_method("bind_stage"):
+		_debug_editor.bind_stage(self)
+	$UILayer.add_child(_debug_editor)
+
+func hot_reload_current_script(target_label: String = "", target_index: int = -1) -> void:
+	_load_all_scripts()
+	var lbl := target_label if not target_label.is_empty() else current_label
+	if not labels.has(lbl):
+		return
+	current_label = lbl
+	event_queue = (labels[lbl] as Array).duplicate(true)
+	if target_index >= 0:
+		current_index = clampi(target_index, 0, max(event_queue.size() - 1, 0))
+	else:
+		current_index = clampi(current_index, 0, max(event_queue.size() - 1, 0))
+	_process_current_event()
 
 func open_pause_menu(default_tab: String = "options") -> void:
 	if is_instance_valid(_active_menu_shell):

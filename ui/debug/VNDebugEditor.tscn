@@ -1,0 +1,160 @@
+[gd_scene format=3 uid="uid://b6duhfyd1mfwd"]
+
+[ext_resource type="Script" uid="uid://fcuhlf2ueoih" path="res://ui/debug/VNDebugEditor.gd" id="1_q7x20"]
+
+[node name="VNDebugEditor" type="Control" unique_id=2094526276]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_q7x20")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1669589390]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=942128490]
+layout_mode = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=1743847131]
+layout_mode = 2
+
+[node name="TopBarHBox" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=46727534]
+layout_mode = 2
+
+[node name="FileOption" type="OptionButton" parent="PanelContainer/MarginContainer/VBoxContainer/TopBarHBox" unique_id=820506031]
+layout_mode = 2
+
+[node name="LabelOption" type="OptionButton" parent="PanelContainer/MarginContainer/VBoxContainer/TopBarHBox" unique_id=246814401]
+layout_mode = 2
+
+[node name="SaveReloadButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/TopBarHBox" unique_id=1983484897]
+layout_mode = 2
+text = "Salvar & Recarregar"
+
+[node name="CloseButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/TopBarHBox" unique_id=1857625115]
+layout_mode = 2
+text = "Fechar (F12)"
+
+[node name="StatusLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1397642296]
+layout_mode = 2
+
+[node name="TabContainer" type="TabContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=736917916]
+layout_mode = 2
+size_flags_vertical = 3
+current_tab = 0
+
+[node name="Roteiro" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer" unique_id=265462119]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="CommandBuilderPanel" type="PanelContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Roteiro" unique_id=1289921358]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Roteiro/CommandBuilderPanel" unique_id=49491152]
+layout_mode = 2
+
+[node name="CmdTypeHBox" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Roteiro/CommandBuilderPanel/VBoxContainer" unique_id=559893309]
+layout_mode = 2
+
+[node name="CmdTypeOption" type="OptionButton" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Roteiro/CommandBuilderPanel/VBoxContainer/CmdTypeHBox" unique_id=1816043233]
+layout_mode = 2
+
+[node name="Param1Option" type="OptionButton" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Roteiro/CommandBuilderPanel/VBoxContainer/CmdTypeHBox" unique_id=290683616]
+layout_mode = 2
+
+[node name="Param2Option" type="OptionButton" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Roteiro/CommandBuilderPanel/VBoxContainer/CmdTypeHBox" unique_id=1239660990]
+layout_mode = 2
+
+[node name="Param3Option" type="OptionButton" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Roteiro/CommandBuilderPanel/VBoxContainer/CmdTypeHBox" unique_id=2127355688]
+layout_mode = 2
+
+[node name="InsertCmdButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Roteiro/CommandBuilderPanel/VBoxContainer/CmdTypeHBox" unique_id=1901245486]
+layout_mode = 2
+text = "Inserir abaixo da linha"
+
+[node name="CmdTextHBox" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Roteiro/CommandBuilderPanel/VBoxContainer" unique_id=1395082396]
+layout_mode = 2
+
+[node name="CmdLineEdit" type="LineEdit" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Roteiro/CommandBuilderPanel/VBoxContainer/CmdTextHBox" unique_id=40350762]
+layout_mode = 2
+placeholder_text = "Texto da fala, narração ou expressão..."
+
+[node name="ApplyLineButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Roteiro/CommandBuilderPanel/VBoxContainer/CmdTextHBox" unique_id=1225633031]
+layout_mode = 2
+text = "Atualizar linha selecionada"
+
+[node name="ScriptLinesScroll" type="ScrollContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Roteiro" unique_id=1235453487]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="ScriptLinesVBox" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Roteiro/ScriptLinesScroll" unique_id=1478650511]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="Tradução" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer" unique_id=1016121108]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="TransFilterHBox" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Tradução" unique_id=115779258]
+layout_mode = 2
+
+[node name="OnlyUntranslatedCheck" type="CheckButton" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Tradução/TransFilterHBox" unique_id=1932837481]
+layout_mode = 2
+text = "Apenas pendentes"
+
+[node name="TransScroll" type="ScrollContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Tradução" unique_id=215518115]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="EntriesVBox" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/Tradução/TransScroll" unique_id=1622068561]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="UI" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer" unique_id=1441843301]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 2
+
+[node name="UIFilterHBox" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/UI" unique_id=221607454]
+layout_mode = 2
+
+[node name="UISectionOption" type="OptionButton" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/UI/UIFilterHBox" unique_id=242084168]
+layout_mode = 2
+
+[node name="UIOnlyPendingCheck" type="CheckButton" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/UI/UIFilterHBox" unique_id=1434015890]
+layout_mode = 2
+text = "Apenas pendentes"
+
+[node name="NewUIKeyEdit" type="LineEdit" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/UI/UIFilterHBox" unique_id=2087817445]
+layout_mode = 2
+placeholder_text = "nova_chave"
+
+[node name="AddUIKeyButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/UI/UIFilterHBox" unique_id=1326677612]
+layout_mode = 2
+text = "Adicionar chave"
+
+[node name="UIScroll" type="ScrollContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/UI" unique_id=1955073926]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="UIEntriesVBox" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/UI/UIScroll" unique_id=23654090]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10

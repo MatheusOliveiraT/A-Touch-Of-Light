@@ -25,6 +25,7 @@
 2. Clone este repositório:
    ```bash
    git clone git@github.com:MatheusOliveiraT/A-Touch-Of-Light.git
+	```
 3. Abra o Godot Project Manager.
 4. Clique em Import e selecione o arquivo project.godot dentro da pasta onde você clonou o repositório.
 5. Abra o projeto no editor e pressione F5 (ou clique em Run Project) para iniciar.
